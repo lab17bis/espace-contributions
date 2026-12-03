@@ -49,6 +49,10 @@ Les réglages sont enregistrés dans le document. Ils partagent les mêmes régl
 
 La page publique du widget, elle, est en lecture seule : elle ne permet pas de voter. Elle masque les propositions cochées *Masquee* et remplace chaque votant par un numéro, mais le partage en lecture publique rend lisibles toutes les tables : posez des règles d'accès avant de diffuser (voir [grist-consultation](https://github.com/lab17bis/grist-consultation)).
 
+## Statistiques de visite
+
+Chaque widget a un onglet *Statistiques* : les visites des pages du document (pages publiques et vues dans Grist) par jour, par heure et par page. Une mise en route d'un clic par document, puis un lien à coller ; rien qui identifie une personne. Le détail est dans le README de chaque widget.
+
 ## Données et droits d'accès
 
 Pour déposer et voter, les personnes doivent être invitées **en éditeur**. Les votes portent l'adresse de leur auteur : ils ne sont pas anonymes pour les propriétaires du document, qui voient la table `Votes`. Pour les masquer, ajoutez une règle d'accès sur cette table dans *Permissions avancées*. C'est un outil de consultation, pas de scrutin. Le formulaire public permet seulement **d'ajouter** une proposition.

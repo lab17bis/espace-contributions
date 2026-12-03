@@ -2,6 +2,10 @@
 
 Les fichiers publiés ne sont jamais retirés : chaque version ajoute ou corrige, sans casser l'existant.
 
+## 2026-12-03 (statistiques de visite)
+- Les widgets de l'espace ont un onglet *Statistiques* : visites des pages du document, sans rien qui identifie une personne.
+- Les fichiers `.grist` ne changent pas : les nouveautés viennent des widgets.
+
 ## 2026-11-28 (vote public)
 - README : la page de vote (grist-questionnaire) se branche sur la table `Votes_publics`, jamais sur `Votes` (correction de sécurité de grist-consultation).
 
