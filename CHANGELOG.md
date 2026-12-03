@@ -2,6 +2,10 @@
 
 Les fichiers publiés ne sont jamais retirés : chaque version ajoute ou corrige, sans casser l'existant.
 
+## 2026-12-03 (formulaire de vote)
+- README : le widget crée lui-même le formulaire de vote (table `Votes_publics`) et son questionnaire ; le lien du formulaire publié se colle dans le widget, qui le vérifie. Un formulaire de dépôt n'est pas un formulaire de vote.
+- Les fichiers `.grist` ne changent pas : le contrôle du vote s'active dans le widget.
+
 ## 2026-12-03 (statistiques de visite)
 - Les widgets de l'espace ont un onglet *Statistiques* : visites des pages du document, sans rien qui identifie une personne.
 - Les fichiers `.grist` ne changent pas : les nouveautés viennent des widgets.
