@@ -2,6 +2,9 @@
 
 Les fichiers publiés ne sont jamais retirés : chaque version ajoute ou corrige, sans casser l'existant.
 
+## 2026-12-15 (pages éditeur)
+- Fichiers `.grist` : les pages qui ouvrent un widget en mode éditeur s'appellent désormais « Éditeur … » (par exemple *Éditeur de l'annuaire*), comme les pages *Éditeur des indicateurs* ou *Éditeur des ressources*. Les pages de lecture (catalogue, tableau de bord) gardent leur nom. Seul le nom des pages change : un document déjà installé n'est pas touché.
+
 ## 2026-12-03 (formulaire de vote)
 - README : le widget crée lui-même le formulaire de vote (table `Votes_publics`) et son questionnaire ; le lien du formulaire publié se colle dans le widget, qui le vérifie. Un formulaire de dépôt n'est pas un formulaire de vote.
 - Les fichiers `.grist` ne changent pas : le contrôle du vote s'active dans le widget.

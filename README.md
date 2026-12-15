@@ -16,7 +16,7 @@ Un **espace** est un document Grist complet — tables, formules, pages, widgets
 
 | Page | Outil | Contenu |
 | --- | --- | --- |
-| **Consultations** | [grist-consultation](https://github.com/lab17bis/grist-consultation) | Consultations en cours et closes, mur des propositions, dépôt, vote, résultats et suites. Tables `Consultations`, `Propositions`, `Criteres`, `Votes`, `Votants`. |
+| **Éditeur des consultations** | [grist-consultation](https://github.com/lab17bis/grist-consultation) | Consultations en cours et closes, mur des propositions, dépôt, vote, résultats et suites. Tables `Consultations`, `Propositions`, `Criteres`, `Votes`, `Votants`. |
 | **Formulaire de dépôt** | [grist-questionnaire](https://github.com/lab17bis/grist-questionnaire) | Formulaire public pour déposer une proposition sans accès au document. Les propositions arrivent dans la consultation cochée « Reçoit le formulaire public ». |
 | **Indicateurs** | [grist-graphique](https://github.com/lab17bis/grist-graphique) | Participation et suites données. Page *Éditeur des indicateurs* pour le modifier. |
 | **Propositions** | tables Grist | Toutes les propositions et leurs soutiens ; page *Votes* pour le détail. Cochez *Masquée* pour retirer un doublon. |
@@ -44,7 +44,7 @@ Les réglages sont enregistrés dans le document. Ils partagent les mêmes régl
 
 ## Deux façons de voter
 
-- **Vote identifié, dans Grist** : les personnes sont invitées en éditeur et votent dans le widget de la page *Consultations*. Grist inscrit leur adresse sur chaque vote. Pour envoyer directement sur cette page, sans menus Grist, ajoutez `?style=light` à l'adresse de la page.
+- **Vote identifié, dans Grist** : les personnes sont invitées en éditeur et votent dans le widget de la page *Éditeur des consultations*. Grist inscrit leur adresse sur chaque vote. Pour envoyer directement sur cette page, sans menus Grist, ajoutez `?style=light` à l'adresse de la page.
 - **Vote public identifié** : pour des personnes sans compte Grist. Un propriétaire choisit, consultation par consultation, un niveau d'identification dans *Réglages › Identification des votes sur la page publique* du widget : ouvert, courriel déclaré, code commun, code individuel ou compte Grist (la table `Codes_vote` n'est créée qu'à l'activation). Il diffuse ensuite une page de vote : le bouton *Créer le formulaire de vote* du même onglet crée un formulaire Grist sur la table `Votes_publics` (créée à l'activation) et son [grist-questionnaire](https://github.com/lab17bis/grist-questionnaire) ; il reste à publier le formulaire dans Grist et à coller son lien dans le widget pour qu'il le vérifie. Jamais sur `Votes` : un formulaire Grist publié peut écrire toutes les colonnes de sa table, y compris l'auteur d'un vote. Le [portail](https://github.com/lab17bis/grist-portail) peut afficher, sous une seule adresse, la page publique de la consultation et cette page de vote. Le détail des niveaux et de leurs limites est dans le README de [grist-consultation](https://github.com/lab17bis/grist-consultation).
 
 La page publique du widget, elle, est en lecture seule : elle ne permet pas de voter, mais son bouton « Voter » ouvre ce questionnaire. Un formulaire de dépôt de propositions n'est pas un formulaire de vote. Elle masque les propositions cochées *Masquee* et remplace chaque votant par un numéro, mais le partage en lecture publique rend lisibles toutes les tables : posez des règles d'accès avant de diffuser (voir [grist-consultation](https://github.com/lab17bis/grist-consultation)).
