@@ -2,6 +2,9 @@
 
 Les fichiers publiés ne sont jamais retirés : chaque version ajoute ou corrige, sans casser l'existant.
 
+## 2026-12-24 (consultation)
+- Fichiers `.grist` : la table `Propositions` contient la colonne `Sans_vote`. Le widget de consultation n'affiche plus d'avertissement à l'ouverture d'un espace neuf. Un document déjà installé n'a rien à refaire : le bouton du message l'ajoute.
+
 ## 2026-12-15 (pages éditeur)
 - Fichiers `.grist` : les pages qui ouvrent un widget en mode éditeur s'appellent désormais « Éditeur … » (par exemple *Éditeur de l'annuaire*), comme les pages *Éditeur des indicateurs* ou *Éditeur des ressources*. Les pages de lecture (catalogue, tableau de bord) gardent leur nom. Seul le nom des pages change : un document déjà installé n'est pas touché.
 
